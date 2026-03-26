@@ -1,0 +1,11 @@
+[deps]
+CDAWeb = "950ff2a9-823f-469c-91a7-754a5d85edca"
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+DimensionalData = "0703355e-b756-11e9-17c0-8b28908087d0"
+ELFINData = "fcbbe0ba-d66e-4e8f-95dd-8166f95b70c5"
+FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
+GeoAACGM = "7d0bd8ea-8a67-4204-9dfc-7af11c683dec"
+GeoCotrans = "4624b3bc-fe35-44f8-bfa8-722ff9c0e307"
+OrdinaryDiffEqTsit5 = "b1df2697-797e-41e3-8120-5422d3b24e4a"
+Speasy = "09b745ad-c67d-442f-94a6-c7f4d1e4d861"
+TsyganenkoModels = "14dfbe45-703c-4bf3-b096-15691adbb981"
